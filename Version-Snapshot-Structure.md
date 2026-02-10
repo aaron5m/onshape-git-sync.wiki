@@ -1,4 +1,4 @@
-# Version Snapshot Structure
+### Structure
 
 Each version is stored in a deterministic folder named by the **version creation timestamp**:
 
