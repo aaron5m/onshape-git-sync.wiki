@@ -1,5 +1,3 @@
-# Project Overview
-
 **Onshape Git Sync** is a Python-based pipeline that connects an Onshape document to a local archive, enabling version tracking, snapshotting, and assembly imaging.
 
 ### Goals
