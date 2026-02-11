@@ -2,7 +2,7 @@ Follow these steps to set up and run the Onshape snapshot automation:
 
 0. **You will need**
   - [Docker](https://www.docker.com/get-started/) 
-  - an onshape document id (the **alphanumeric** string, no slashes, in the url after document/ when you open your document)
+  - an onshape document id  
   - an onshape API key and Secret key [Onshape API Keys](https://onshape-public.github.io/docs/auth/apikeys/)
   - a github classic personal access token [Github Classic Personal Access Token](https://medium.com/@mbohlip/how-to-generate-a-classic-personal-access-token-in-github-04985b5432c7) 
 
