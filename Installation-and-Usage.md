@@ -1,5 +1,3 @@
-## Installation & Usage
-
 Follow these steps to set up and run the Onshape snapshot automation:
 
 0. **You will need**
