@@ -32,4 +32,4 @@ Using this repository in tandem with your Onshape progress yields an 🚀 **auto
 
 # STATUS ✅
 
-As of 2026 Feb 12 the **updates to this repo have been automated through an EC2 instance with AWS Linux 2023** (a modest simulation of a CI/CD pipeline). The repo has now been tested and verified to run on MacOS Sequoia and AWS Linux 2023. Follow the instructions below to use it yourself.
+As of 2026 Feb 12 the **updates to this repo have been automated through an EC2 instance with AWS Linux 2023** (a modest simulation of a CI/CD pipeline). The repo has now been tested and verified to run on MacOS Sequoia and AWS Linux 2023. Follow the instructions at [installations-and-usage](https://github.com/aaron5m/onshape-git-sync/wiki/Installation-and-Usage) to use it yourself.
